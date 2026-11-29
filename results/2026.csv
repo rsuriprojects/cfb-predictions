@@ -837,3 +837,56 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-11-27,2026,13,regular,Tulsa,UTSA,UTSA,0.6478,0.6478,22,28,UTSA,True,True,False,UTSA,0.5514,True
 2026-11-27,2026,13,regular,West Virginia,Utah,Utah,0.963,0.963,28,52,Utah,True,True,False,Utah,0.8989,True
 2026-11-27,2026,13,regular,Minnesota,Wisconsin,Wisconsin,0.6467,0.6467,5,28,Wisconsin,True,True,False,Wisconsin,0.6908,True
+2026-11-28,2026,13,regular,Auburn,Alabama,Alabama,0.8844,0.8844,30,23,Auburn,False,True,False,Alabama,0.8316,False
+2026-11-28,2026,13,regular,Arizona State,Arizona,Arizona,0.7844,0.7844,21,42,Arizona,True,True,False,Arizona,0.6575,True
+2026-11-28,2026,13,regular,LSU,Arkansas,LSU,0.1629,0.8371,25,10,LSU,True,True,False,LSU,0.8271,True
+2026-11-28,2026,13,regular,Troy,Arkansas State,Arkansas State,0.6325,0.6325,7,21,Arkansas State,True,True,False,Arkansas State,0.5934,True
+2026-11-28,2026,13,regular,Cincinnati,BYU,BYU,0.9229,0.9229,10,42,BYU,True,True,False,BYU,0.8173,True
+2026-11-28,2026,13,regular,Central Michigan,Ball State,Central Michigan,0.3445,0.6555,17,10,Central Michigan,True,True,False,Central Michigan,0.6369,True
+2026-11-28,2026,13,regular,Massachusetts,Bowling Green,Bowling Green,0.6159,0.6159,16,13,Massachusetts,False,True,False,Bowling Green,0.5174,False
+2026-11-28,2026,13,regular,Pittsburgh,California,Pittsburgh,0.1631,0.8369,17,41,California,False,True,False,Pittsburgh,0.718,False
+2026-11-28,2026,13,regular,Navy,Charlotte,Navy,0.3216,0.6784,28,26,Navy,True,True,False,Navy,0.8525,True
+2026-11-28,2026,13,regular,South Carolina,Clemson,South Carolina,0.3742,0.6258,17,21,Clemson,False,True,False,Clemson,0.5934,True
+2026-11-28,2026,13,regular,UCF,Colorado,Colorado,0.6081,0.6081,28,47,Colorado,True,True,False,Colorado,0.5108,True
+2026-11-28,2026,13,regular,Boise State,Colorado State,Boise State,0.0589,0.9411,49,28,Boise State,True,True,False,Boise State,0.9082,True
+2026-11-28,2026,13,regular,Jacksonville State,Delaware,Delaware,0.5733,0.5733,28,14,Jacksonville State,False,True,False,Delaware,0.5325,False
+2026-11-28,2026,13,regular,Florida Atlantic,East Carolina,East Carolina,0.6714,0.6714,42,16,Florida Atlantic,False,True,False,East Carolina,0.5427,False
+2026-11-28,2026,13,regular,Sam Houston,Florida International,Florida International,0.8087,0.8087,16,28,Florida International,True,True,False,Florida International,0.7958,True
+2026-11-28,2026,13,regular,Oregon State,Fresno State,Fresno State,0.5967,0.5967,38,10,Oregon State,False,True,False,Fresno State,0.584,False
+2026-11-28,2026,13,regular,Georgia Tech,Georgia,Georgia,0.9846,0.9846,0,63,Georgia,True,True,False,Georgia,0.9761,True
+2026-11-28,2026,13,regular,Louisiana Tech,Georgia Southern,Louisiana Tech,0.4617,0.5383,3,41,Georgia Southern,False,True,False,Georgia Southern,0.5514,True
+2026-11-28,2026,13,regular,Louisiana,Georgia State,Louisiana,0.3405,0.6595,40,38,Louisiana,True,True,False,Louisiana,0.6447,True
+2026-11-28,2026,13,regular,Sacramento State,Hawai'i,Hawai'i,0.8213,0.8213,13,16,Hawai'i,True,True,False,Hawai'i,0.8,True
+2026-11-28,2026,13,regular,Baylor,Houston,Houston,0.5846,0.5846,27,30,Houston,True,True,False,Houston,0.6225,True
+2026-11-28,2026,13,regular,Purdue,Indiana,Indiana,0.9695,0.9695,14,41,Indiana,True,True,False,Indiana,0.9124,True
+2026-11-28,2026,13,regular,Kansas State,Iowa State,Iowa State,0.7258,0.7258,20,38,Iowa State,True,True,False,Iowa State,0.6092,True
+2026-11-28,2026,13,regular,Coastal Carolina,James Madison,James Madison,0.8714,0.8714,10,66,James Madison,True,True,False,James Madison,0.8579,True
+2026-11-28,2026,13,regular,Louisville,Kentucky,Louisville,0.3552,0.6448,21,24,Kentucky,False,True,False,Kentucky,0.5174,True
+2026-11-28,2026,13,regular,Penn State,Maryland,Penn State,0.2804,0.7196,27,26,Penn State,True,True,False,Penn State,0.7136,True
+2026-11-28,2026,13,regular,Boston College,Miami,Miami,0.9772,0.9772,11,45,Miami,True,True,False,Miami,0.9396,True
+2026-11-28,2026,13,regular,New Mexico State,Middle Tennessee,Middle Tennessee,0.7432,0.7432,35,49,Middle Tennessee,True,True,False,Middle Tennessee,0.583,True
+2026-11-28,2026,13,regular,Oklahoma,Missouri,Oklahoma,0.4879,0.5121,34,31,Oklahoma,True,True,False,Missouri,0.5174,False
+2026-11-28,2026,13,regular,Liberty,Missouri State,Liberty,0.105,0.895,52,29,Liberty,True,True,False,Liberty,0.8173,True
+2026-11-28,2026,13,regular,NC State,North Carolina,North Carolina,0.8068,0.8068,6,35,North Carolina,True,True,False,NC State,0.5174,False
+2026-11-28,2026,13,regular,UAB,North Texas,North Texas,0.6916,0.6916,8,23,North Texas,True,True,False,North Texas,0.6164,True
+2026-11-28,2026,13,regular,UTEP,Northern Illinois,Northern Illinois,0.562,0.562,24,31,Northern Illinois,True,True,False,Northern Illinois,0.6092,True
+2026-11-28,2026,13,regular,Illinois,Northwestern,Northwestern,0.7018,0.7018,17,31,Northwestern,True,True,False,Illinois,0.6092,False
+2026-11-28,2026,13,regular,Michigan,Ohio State,Ohio State,0.8825,0.8825,0,45,Ohio State,True,True,False,Ohio State,0.7819,True
+2026-11-28,2026,13,regular,Kansas,Oklahoma State,Oklahoma State,0.6778,0.6778,47,49,Oklahoma State,True,True,False,Oklahoma State,0.6636,True
+2026-11-28,2026,13,regular,Southern Miss,Old Dominion,Old Dominion,0.7071,0.7071,27,10,Southern Miss,False,True,False,Old Dominion,0.6164,False
+2026-11-28,2026,13,regular,Washington,Oregon,Oregon,0.8448,0.8448,33,27,Washington,False,True,False,Oregon,0.7768,False
+2026-11-28,2026,13,regular,Army,Rice,Army,0.3908,0.6092,35,17,Army,True,True,False,Army,0.669,True
+2026-11-28,2026,13,regular,Michigan State,Rutgers,Michigan State,0.3758,0.6242,25,21,Michigan State,True,True,False,Michigan State,0.5635,True
+2026-11-28,2026,13,regular,Tulane,South Florida,South Florida,0.7282,0.7282,24,34,South Florida,True,True,False,South Florida,0.6854,True
+2026-11-28,2026,13,regular,SMU,Stanford,SMU,0.3347,0.6653,34,35,Stanford,False,True,False,SMU,0.718,False
+2026-11-28,2026,13,regular,Notre Dame,Syracuse,Notre Dame,0.0404,0.9596,52,17,Notre Dame,True,True,False,Notre Dame,0.887,True
+2026-11-28,2026,13,regular,USC,UCLA,UCLA,0.6181,0.6181,45,10,USC,False,True,False,UCLA,0.5514,False
+2026-11-28,2026,13,regular,Marshall,UL Monroe,Marshall,0.3069,0.6931,27,17,Marshall,True,True,False,Marshall,0.6092,True
+2026-11-28,2026,13,regular,Nevada,UNLV,UNLV,0.75,0.75,14,34,UNLV,True,True,False,UNLV,0.6164,True
+2026-11-28,2026,13,regular,Texas State,Utah State,Texas State,0.2167,0.7833,31,37,Utah State,False,True,False,Texas State,0.707,False
+2026-11-28,2026,13,regular,Tennessee,Vanderbilt,Tennessee,0.1029,0.8971,26,12,Tennessee,True,True,False,Tennessee,0.5934,True
+2026-11-28,2026,13,regular,Virginia,Virginia Tech,Virginia Tech,0.6211,0.6211,37,13,Virginia,False,True,False,Virginia Tech,0.5325,False
+2026-11-28,2026,13,regular,Duke,Wake Forest,Wake Forest,0.8736,0.8736,7,31,Wake Forest,True,True,False,Wake Forest,0.7478,True
+2026-11-28,2026,13,regular,San Diego State,Washington State,San Diego State,0.3795,0.6205,14,20,Washington State,False,True,False,Washington State,0.5339,True
+2026-11-28,2026,13,regular,Kennesaw State,Western Kentucky,Western Kentucky,0.6559,0.6559,35,31,Kennesaw State,False,True,False,Kennesaw State,0.5174,True
+2026-11-28,2026,13,regular,UConn,Wyoming,UConn,0.4656,0.5344,17,10,UConn,True,True,False,UConn,0.5635,True

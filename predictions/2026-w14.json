@@ -12,7 +12,26 @@
     "fbs_both": true,
     "neutral": false,
     "p_home": 0.8649,
-    "pick": "Liberty"
+    "pick": "Liberty",
+    "fav": "Liberty",
+    "fav_prob": 0.8171
+  },
+  {
+    "id": 401869546,
+    "logged_at_utc": "2026-11-29T19:25:05.954896+00:00",
+    "game_date": "2026-12-04",
+    "kickoff_utc": "2026-12-05T00:00:00.000Z",
+    "season": 2026,
+    "week": 14,
+    "season_type": "regular",
+    "away": "Louisiana Tech",
+    "home": "Georgia Southern",
+    "fbs_both": true,
+    "neutral": false,
+    "p_home": 0.7354,
+    "pick": "Georgia Southern",
+    "fav": "Georgia Southern",
+    "fav_prob": 0.6067
   },
   {
     "id": 401869533,
@@ -78,6 +97,59 @@
     "fbs_both": true,
     "neutral": true,
     "p_home": 0.2454,
-    "pick": "Toledo"
+    "pick": "Toledo",
+    "fav": "Toledo",
+    "fav_prob": 0.7286
+  },
+  {
+    "id": 401869545,
+    "logged_at_utc": "2026-11-29T19:25:05.954896+00:00",
+    "game_date": "2026-12-05",
+    "kickoff_utc": "2026-12-05T21:00:00.000Z",
+    "season": 2026,
+    "week": 14,
+    "season_type": "regular",
+    "away": "Texas",
+    "home": "Georgia",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.7405,
+    "pick": "Georgia",
+    "fav": "Georgia",
+    "fav_prob": 0.7443
+  },
+  {
+    "id": 401869532,
+    "logged_at_utc": "2026-11-29T19:25:05.954896+00:00",
+    "game_date": "2026-12-05",
+    "kickoff_utc": "2026-12-06T01:00:00.000Z",
+    "season": 2026,
+    "week": 14,
+    "season_type": "regular",
+    "away": "North Texas",
+    "home": "UTSA",
+    "fbs_both": true,
+    "neutral": false,
+    "p_home": 0.7288,
+    "pick": "UTSA",
+    "fav": "UTSA",
+    "fav_prob": 0.7168
+  },
+  {
+    "id": 401869534,
+    "logged_at_utc": "2026-11-29T19:25:05.954896+00:00",
+    "game_date": "2026-12-05",
+    "kickoff_utc": "2026-12-06T01:00:00.000Z",
+    "season": 2026,
+    "week": 14,
+    "season_type": "regular",
+    "away": "Indiana",
+    "home": "UCLA",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.2417,
+    "pick": "Indiana",
+    "fav": "Indiana",
+    "fav_prob": 0.8284
   }
 ]
