@@ -68,6 +68,23 @@
     "fav_prob": 0.8465
   },
   {
+    "id": 401874049,
+    "logged_at_utc": "2026-12-01T00:09:10.226752+00:00",
+    "game_date": "2026-12-04",
+    "kickoff_utc": "2026-12-05T02:00:00.000Z",
+    "season": 2026,
+    "week": 14,
+    "season_type": "regular",
+    "away": "North Dakota State",
+    "home": "New Mexico",
+    "fbs_both": true,
+    "neutral": false,
+    "p_home": 0.7134,
+    "pick": "New Mexico",
+    "fav": "New Mexico",
+    "fav_prob": 0.7002
+  },
+  {
     "id": 401858318,
     "logged_at_utc": "2026-11-27T20:03:17.989172+00:00",
     "game_date": "2026-12-05",
