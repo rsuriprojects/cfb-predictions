@@ -890,3 +890,8 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-11-28,2026,13,regular,San Diego State,Washington State,San Diego State,0.3795,0.6205,14,20,Washington State,False,True,False,Washington State,0.5339,True
 2026-11-28,2026,13,regular,Kennesaw State,Western Kentucky,Western Kentucky,0.6559,0.6559,35,31,Kennesaw State,False,True,False,Kennesaw State,0.5174,True
 2026-11-28,2026,13,regular,UConn,Wyoming,UConn,0.4656,0.5344,17,10,UConn,True,True,False,UConn,0.5635,True
+2026-12-04,2026,14,regular,San Diego State,Boise State,Boise State,0.8112,0.8112,17,28,Boise State,True,True,False,Boise State,0.8465,True
+2026-12-04,2026,14,regular,Louisiana Tech,Georgia Southern,Georgia Southern,0.7354,0.7354,17,41,Georgia Southern,True,True,False,Georgia Southern,0.6067,True
+2026-12-04,2026,14,regular,Jacksonville State,Liberty,Liberty,0.8649,0.8649,20,17,Jacksonville State,False,True,False,Liberty,0.8171,False
+2026-12-04,2026,14,regular,North Dakota State,New Mexico,New Mexico,0.7134,0.7134,27,30,New Mexico,True,True,False,New Mexico,0.7002,True
+2026-12-04,2026,14,regular,Texas Tech,Utah,Utah,0.5311,0.5311,33,34,Utah,True,True,False,Utah,0.5427,True

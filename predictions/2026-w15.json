@@ -1,0 +1,19 @@
+[
+  {
+    "id": 401862844,
+    "logged_at_utc": "2026-12-05T19:23:14.665282+00:00",
+    "game_date": "2026-12-12",
+    "kickoff_utc": "2026-12-12T20:00:00.000Z",
+    "season": 2026,
+    "week": 15,
+    "season_type": "regular",
+    "away": "Navy",
+    "home": "Army",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.5313,
+    "pick": "Army",
+    "fav": "Army",
+    "fav_prob": 0.5108
+  }
+]
