@@ -895,3 +895,8 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-04,2026,14,regular,Jacksonville State,Liberty,Liberty,0.8649,0.8649,20,17,Jacksonville State,False,True,False,Liberty,0.8171,False
 2026-12-04,2026,14,regular,North Dakota State,New Mexico,New Mexico,0.7134,0.7134,27,30,New Mexico,True,True,False,New Mexico,0.7002,True
 2026-12-04,2026,14,regular,Texas Tech,Utah,Utah,0.5311,0.5311,33,34,Utah,True,True,False,Utah,0.5427,True
+2026-12-05,2026,14,regular,Toledo,Buffalo,Toledo,0.2454,0.7546,17,16,Toledo,True,True,False,Toledo,0.7286,True
+2026-12-05,2026,14,regular,Texas,Georgia,Georgia,0.7405,0.7405,17,34,Georgia,True,True,False,Georgia,0.7443,True
+2026-12-05,2026,14,regular,Wake Forest,Miami,Wake Forest,0.4245,0.5755,34,31,Wake Forest,True,True,False,Miami,0.5635,False
+2026-12-05,2026,14,regular,Indiana,UCLA,Indiana,0.2417,0.7583,21,31,Indiana,True,True,False,Indiana,0.8284,True
+2026-12-05,2026,14,regular,North Texas,UTSA,UTSA,0.7288,0.7288,38,39,UTSA,True,True,False,UTSA,0.7168,True
