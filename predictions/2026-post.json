@@ -1,0 +1,19 @@
+[
+  {
+    "id": 401874403,
+    "logged_at_utc": "2026-12-08T00:35:54.411783+00:00",
+    "game_date": "2026-12-15",
+    "kickoff_utc": "2026-12-15T22:30:00.000Z",
+    "season": 2026,
+    "week": 1,
+    "season_type": "postseason",
+    "away": "Kennesaw State",
+    "home": "Tulsa",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.7322,
+    "pick": "Tulsa",
+    "fav": "Tulsa",
+    "fav_prob": 0.7185
+  }
+]
