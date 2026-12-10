@@ -32,5 +32,22 @@
     "pick": "North Texas",
     "fav": "North Texas",
     "fav_prob": 0.7842
+  },
+  {
+    "id": 401932016,
+    "logged_at_utc": "2026-12-10T01:34:28.113444+00:00",
+    "game_date": "2026-12-16",
+    "kickoff_utc": "2026-12-17T00:30:00.000Z",
+    "season": 2026,
+    "week": 1,
+    "season_type": "postseason",
+    "away": "South Alabama",
+    "home": "Fresno State",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.5353,
+    "pick": "Fresno State",
+    "fav": "Fresno State",
+    "fav_prob": 0.6632
   }
 ]
