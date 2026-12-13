@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T04:19:53.237306+00:00",
+ "generated_at_utc": "2026-12-13T03:02:10.059256+00:00",
  "season": 2026,
  "elo": {
   "Georgia": 1937.6,
@@ -125,16 +125,16 @@
   "Old Dominion": 1316.4,
   "Missouri State": 1312.9,
   "San Jos\u00e9 State": 1312.1,
+  "Army": 1308.4,
   "Bowling Green": 1299.7,
-  "Army": 1299.6,
   "Kent State": 1292.8,
   "Rice": 1289.6,
   "Massachusetts": 1288.0,
   "Akron": 1274.7,
   "Ball State": 1271.0,
   "Charlotte": 1263.6,
-  "Navy": 1253.8,
   "UL Monroe": 1249.6,
+  "Navy": 1244.9,
   "New Mexico State": 1235.0,
   "Sam Houston": 1232.0,
   "Sacramento State": 1229.0,
@@ -835,19 +835,6 @@
  },
  "games": [
   {
-   "id": 401862844,
-   "game_date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:00:00.000Z",
-   "week": 15,
-   "season_type": "regular",
-   "away": "Navy",
-   "home": "Army",
-   "fbs_both": true,
-   "neutral": true,
-   "p_home": 0.5313,
-   "pick": "Army"
-  },
-  {
    "id": 401874403,
    "game_date": "2026-12-15",
    "kickoff_utc": "2026-12-15T22:30:00.000Z",
@@ -1182,7 +1169,7 @@
    "home": "Virginia Tech",
    "fbs_both": true,
    "neutral": true,
-   "p_home": 0.6343,
+   "p_home": 0.6108,
    "pick": "Virginia Tech"
   },
   {
