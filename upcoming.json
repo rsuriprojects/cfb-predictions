@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-15T08:46:34.130348+00:00",
+ "generated_at_utc": "2026-12-16T05:05:29.923594+00:00",
  "season": 2026,
  "elo": {
   "Georgia": 1937.6,
@@ -75,6 +75,7 @@
   "Louisiana Tech": 1485.7,
   "Maryland": 1482.5,
   "UConn": 1480.1,
+  "Tulsa": 1479.3,
   "Florida Atlantic": 1478.7,
   "South Florida": 1473.8,
   "Georgia Tech": 1473.7,
@@ -83,7 +84,6 @@
   "Colorado": 1471.1,
   "North Dakota State": 1470.3,
   "Cincinnati": 1468.9,
-  "Tulsa": 1468.8,
   "UCF": 1464.1,
   "Miami (OH)": 1463.8,
   "Kansas State": 1461.7,
@@ -111,9 +111,9 @@
   "Georgia State": 1381.5,
   "Western Kentucky": 1380.6,
   "Southern Miss": 1380.0,
-  "Kennesaw State": 1379.5,
   "Middle Tennessee": 1371.7,
   "Florida International": 1371.0,
+  "Kennesaw State": 1369.0,
   "Eastern Michigan": 1364.4,
   "Nevada": 1362.4,
   "Air Force": 1359.3,
@@ -834,32 +834,6 @@
   ]
  },
  "games": [
-  {
-   "id": 401874403,
-   "game_date": "2026-12-15",
-   "kickoff_utc": "2026-12-15T22:30:00.000Z",
-   "week": 1,
-   "season_type": "postseason",
-   "away": "Kennesaw State",
-   "home": "Tulsa",
-   "fbs_both": true,
-   "neutral": true,
-   "p_home": 0.7322,
-   "pick": "Tulsa"
-  },
-  {
-   "id": 401874404,
-   "game_date": "2026-12-15",
-   "kickoff_utc": "2026-12-16T02:00:00.000Z",
-   "week": 1,
-   "season_type": "postseason",
-   "away": "Buffalo",
-   "home": "North Texas",
-   "fbs_both": true,
-   "neutral": true,
-   "p_home": 0.6062,
-   "pick": "North Texas"
-  },
   {
    "id": 401932016,
    "game_date": "2026-12-16",

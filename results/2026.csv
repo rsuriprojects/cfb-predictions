@@ -901,3 +901,4 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-05,2026,14,regular,Indiana,UCLA,Indiana,0.2417,0.7583,21,31,Indiana,True,True,False,Indiana,0.8284,True
 2026-12-05,2026,14,regular,North Texas,UTSA,UTSA,0.7288,0.7288,38,39,UTSA,True,True,False,UTSA,0.7168,True
 2026-12-12,2026,15,regular,Navy,Army,Army,0.5313,0.5313,24,27,Army,True,True,False,Army,0.5108,True
+2026-12-15,2026,1,postseason,Kennesaw State,Tulsa,Tulsa,0.7322,0.7322,23,29,Tulsa,True,True,False,Tulsa,0.7185,True
