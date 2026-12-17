@@ -321,5 +321,22 @@
     "pick": "Wyoming",
     "fav": "Wyoming",
     "fav_prob": 0.5694
+  },
+  {
+    "id": 401874416,
+    "logged_at_utc": "2026-12-17T17:15:07.399472+00:00",
+    "game_date": "2026-12-24",
+    "kickoff_utc": "2026-12-25T00:00:00.000Z",
+    "season": 2026,
+    "week": 1,
+    "season_type": "postseason",
+    "away": "San Diego State",
+    "home": "UNLV",
+    "fbs_both": true,
+    "neutral": true,
+    "p_home": 0.5239,
+    "pick": "UNLV",
+    "fav": "UNLV",
+    "fav_prob": 0.5569
   }
 ]
