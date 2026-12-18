@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-17T17:15:16.854304+00:00",
+ "generated_at_utc": "2026-12-18T16:50:35.324133+00:00",
  "season": 2026,
  "elo": {
   "Georgia": 1937.6,
@@ -834,19 +834,6 @@
   ]
  },
  "games": [
-  {
-   "id": 401874405,
-   "game_date": "2026-12-18",
-   "kickoff_utc": "2026-12-18T16:00:00.000Z",
-   "week": 1,
-   "season_type": "postseason",
-   "away": "UConn",
-   "home": "Florida Atlantic",
-   "fbs_both": true,
-   "neutral": false,
-   "p_home": 0.6031,
-   "pick": "Florida Atlantic"
-  },
   {
    "id": 401874406,
    "game_date": "2026-12-18",
