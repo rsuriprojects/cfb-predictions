@@ -904,3 +904,6 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-15,2026,1,postseason,North Texas,Buffalo,North Texas,0.3646,0.6354,35,44,North Texas,True,True,False,North Texas,0.7842,True
 2026-12-15,2026,1,postseason,Kennesaw State,Tulsa,Tulsa,0.7322,0.7322,23,29,Tulsa,True,True,False,Tulsa,0.7185,True
 2026-12-16,2026,1,postseason,South Alabama,Fresno State,Fresno State,0.5353,0.5353,7,38,Fresno State,True,True,False,Fresno State,0.6632,True
+2026-12-18,2026,1,postseason,Cincinnati,Alabama,Alabama,0.9421,0.9421,27,37,Alabama,True,True,False,Alabama,0.799,True
+2026-12-18,2026,1,postseason,Indiana,BYU,BYU,0.5002,0.5002,21,31,BYU,True,True,False,BYU,0.5325,True
+2026-12-18,2026,1,postseason,UConn,Florida Atlantic,Florida Atlantic,0.6031,0.6031,42,17,UConn,False,True,False,UConn,0.6107,True
