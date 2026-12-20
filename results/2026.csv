@@ -907,3 +907,6 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-18,2026,1,postseason,Cincinnati,Alabama,Alabama,0.9421,0.9421,27,37,Alabama,True,True,False,Alabama,0.799,True
 2026-12-18,2026,1,postseason,Indiana,BYU,BYU,0.5002,0.5002,21,31,BYU,True,True,False,BYU,0.5325,True
 2026-12-18,2026,1,postseason,UConn,Florida Atlantic,Florida Atlantic,0.6031,0.6031,42,17,UConn,False,True,False,UConn,0.6107,True
+2026-12-19,2026,1,postseason,Texas Tech,Miami,Miami,0.6889,0.6889,33,35,Miami,True,True,False,Miami,0.6958,True
+2026-12-19,2026,1,postseason,Iowa,Tennessee,Tennessee,0.6965,0.6965,25,24,Iowa,False,True,False,Tennessee,0.6369,False
+2026-12-19,2026,1,postseason,Boise State,Texas,Texas,0.8294,0.8294,18,44,Texas,True,True,False,Texas,0.8989,True
