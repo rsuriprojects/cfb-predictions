@@ -76,6 +76,71 @@ def roster_inputs():
     return saved
 
 
+def write_bracket(games, elo, eff, ros, weights, pre, fbs_names, fbs):
+    """bracket/<season>.json for the playoff page, if this season's field is set.
+
+    Holds the model's chance for every possible playoff matchup (neutral site,
+    today's ratings), and every playoff game played or scheduled so far with
+    its locked pre-game pick. Uses no extra API calls.
+    """
+    field = load_json(f"bracket/{SEASON}-field.json", None)
+    if not field:
+        return
+    seeds = field["seeds"]
+    sset = set(seeds)
+
+    def raw(a, b):
+        g = {"homeTeam": a, "awayTeam": b, "neutralSite": True, "seasonType": "postseason",
+             "week": 1, "homeClassification": "fbs", "awayClassification": "fbs"}
+        return model.prob(weights, model.features(dict(elo), ros, g, eff))
+
+    pairs = {}
+    for i, a in enumerate(seeds):
+        for b in seeds[i + 1:]:
+            # Neutral site: average both home/away orderings so it's symmetric.
+            pairs[f"{a}|{b}"] = round((raw(a, b) + 1 - raw(b, a)) / 2, 4)
+
+    logged = {p["id"]: p for p in load_json(f"predictions/{SEASON}-post.json", [])}
+    played = []
+    for g in games:
+        if g.get("seasonType") != "postseason" or g["homeTeam"] not in sset \
+                or g["awayTeam"] not in sset:
+            continue
+        p = logged.get(g["id"])
+        played.append({
+            "id": g["id"], "home": g["homeTeam"], "away": g["awayTeam"],
+            "kickoff_utc": g.get("startDate"), "neutral": bool(g.get("neutralSite")),
+            "venue": g.get("venue"), "notes": g.get("notes"),
+            "final": bool(model.is_final(g)),
+            "home_pts": g.get("homePoints"), "away_pts": g.get("awayPoints"),
+            "p_home": p["p_home"] if p else round(pre[g["id"]]["p_home"], 4),
+            "locked": bool(p),
+        })
+    played.sort(key=lambda x: x["kickoff_utc"] or "")
+
+    rec = {t: [0, 0] for t in seeds}
+    for g in games:
+        if not model.is_final(g) or g["homePoints"] == g["awayPoints"]:
+            continue
+        hw = g["homePoints"] > g["awayPoints"]
+        for t, won in ((g["homeTeam"], hw), (g["awayTeam"], not hw)):
+            if t in rec:
+                rec[t][0 if won else 1] += 1
+    info = {t["school"]: t for t in fbs}
+    save_json(f"bracket/{SEASON}.json", {
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "season": SEASON,
+        **{k: v for k, v in field.items() if k != "note"},
+        "teams": {t: {"abbr": info.get(t, {}).get("abbreviation") or t[:4].upper(),
+                      "color": info.get(t, {}).get("color") or "#555",
+                      "conf": info.get(t, {}).get("conference") or "",
+                      "elo": round(elo.get(t, 0), 1), "record": rec[t]} for t in seeds},
+        "pairs": pairs,
+        "games": played,
+    }, indent=1)
+    print(f"wrote bracket/{SEASON}.json: {len(played)} playoff games")
+
+
 def main():
     m = load_json("model.json", None)
     params, weights = m["params"], m["weights"]
@@ -231,6 +296,7 @@ def main():
     save_json(f"ratings/{SEASON}.json", {t: round(v, 1) for t, v in
                                           sorted(elo.items(), key=lambda kv: -kv[1])})
     save_json(f"efficiency/{SEASON}.json", eff)
+    write_bracket(games, elo, eff, ros, weights, pre, fbs_names, r["fbs"])
     print(f"wrote {len(upcoming)} upcoming games; API calls this run: {cfbd.CALLS}")
 
 

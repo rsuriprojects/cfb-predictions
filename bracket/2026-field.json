@@ -1,0 +1,11 @@
+{
+  "note": "The 12-team field, by seed. Written once when the bracket is announced; daily.py fills in games and model odds into bracket/<season>.json.",
+  "seeds": ["Georgia", "Utah", "Notre Dame", "Wake Forest", "Texas", "Tennessee",
+            "Miami", "BYU", "Indiana", "Texas Tech", "Iowa", "Boise State"],
+  "quarterfinals": {"1": "Peach Bowl", "2": "Fiesta Bowl", "3": "Cotton Bowl", "4": "Rose Bowl"},
+  "semifinals": "Orange & Sugar Bowls",
+  "semis_date": "Jan 14–15",
+  "final": "National Championship",
+  "final_date": "Jan 25",
+  "final_venue": "Allegiant Stadium, Las Vegas"
+}
