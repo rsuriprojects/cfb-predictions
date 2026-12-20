@@ -148,6 +148,8 @@
   }
   .tabbar button:hover { color: var(--ink); }
   .tabbar button.on { background: var(--ink); color: #0a0b10; }
+  .tabbar .tablink { font: 600 14px Inter, sans-serif; padding: 9px 18px; border-radius: 999px; white-space: nowrap; text-decoration: none; color: var(--accent-2); background: rgba(255,176,0,.12); transition: background .2s; }
+  .tabbar .tablink:hover { background: rgba(255,176,0,.22); }
   .tabbar .count { font: 700 11px var(--mono); margin-left: 6px; opacity: .6; }
 
   section.panel { display: none; padding: 18px 0 40px; animation: rise .4s ease; }
@@ -381,6 +383,7 @@
       <button data-tab="upcoming">Upcoming<span class="count" id="c-up"></span></button>
       <button data-tab="past">Past games<span class="count" id="c-past"></span></button>
       <button data-tab="ranks">Power rankings</button>
+      <a class="tablink" href="bracket.html">Playoff bracket →</a>
     </div>
   </nav>
 
