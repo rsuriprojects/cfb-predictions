@@ -1,0 +1,333 @@
+{
+ "generated_at_utc": "2026-12-20T20:13:42.273929+00:00",
+ "season": 2026,
+ "seeds": [
+  "Georgia",
+  "Utah",
+  "Notre Dame",
+  "Wake Forest",
+  "Texas",
+  "Tennessee",
+  "Miami",
+  "BYU",
+  "Indiana",
+  "Texas Tech",
+  "Iowa",
+  "Boise State"
+ ],
+ "quarterfinals": {
+  "1": "Peach Bowl",
+  "2": "Fiesta Bowl",
+  "3": "Cotton Bowl",
+  "4": "Rose Bowl"
+ },
+ "semifinals": "Orange & Sugar Bowls",
+ "semis_date": "Jan 14\u201315",
+ "final": "National Championship",
+ "final_date": "Jan 25",
+ "final_venue": "Allegiant Stadium, Las Vegas",
+ "teams": {
+  "Georgia": {
+   "abbr": "UGA",
+   "color": "#ba0c2f",
+   "conf": "SEC",
+   "elo": 1937.6,
+   "record": [
+    12,
+    1
+   ]
+  },
+  "Utah": {
+   "abbr": "UTAH",
+   "color": "#be0000",
+   "conf": "Big 12",
+   "elo": 1731.6,
+   "record": [
+    13,
+    0
+   ]
+  },
+  "Notre Dame": {
+   "abbr": "ND",
+   "color": "#0c2340",
+   "conf": "FBS Independents",
+   "elo": 1849.3,
+   "record": [
+    11,
+    1
+   ]
+  },
+  "Wake Forest": {
+   "abbr": "WAKE",
+   "color": "#ceb888",
+   "conf": "ACC",
+   "elo": 1704.9,
+   "record": [
+    12,
+    1
+   ]
+  },
+  "Texas": {
+   "abbr": "TEX",
+   "color": "#bf5700",
+   "conf": "SEC",
+   "elo": 1856.1,
+   "record": [
+    11,
+    3
+   ]
+  },
+  "Tennessee": {
+   "abbr": "TENN",
+   "color": "#ff8200",
+   "conf": "SEC",
+   "elo": 1800.1,
+   "record": [
+    10,
+    3
+   ]
+  },
+  "Miami": {
+   "abbr": "MIA",
+   "color": "#f47321",
+   "conf": "ACC",
+   "elo": 1800.0,
+   "record": [
+    12,
+    2
+   ]
+  },
+  "BYU": {
+   "abbr": "BYU",
+   "color": "#003da5",
+   "conf": "Big 12",
+   "elo": 1694.9,
+   "record": [
+    11,
+    2
+   ]
+  },
+  "Indiana": {
+   "abbr": "IU",
+   "color": "#990000",
+   "conf": "Big Ten",
+   "elo": 1705.3,
+   "record": [
+    11,
+    3
+   ]
+  },
+  "Texas Tech": {
+   "abbr": "TTU",
+   "color": "#c30020",
+   "conf": "Big 12",
+   "elo": 1714.2,
+   "record": [
+    11,
+    3
+   ]
+  },
+  "Iowa": {
+   "abbr": "IOWA",
+   "color": "#000000",
+   "conf": "Big Ten",
+   "elo": 1708.8,
+   "record": [
+    11,
+    2
+   ]
+  },
+  "Boise State": {
+   "abbr": "BOIS",
+   "color": "#0033a0",
+   "conf": "Pac-12",
+   "elo": 1614.7,
+   "record": [
+    11,
+    3
+   ]
+  }
+ },
+ "pairs": {
+  "Georgia|Utah": 0.8,
+  "Georgia|Notre Dame": 0.5688,
+  "Georgia|Wake Forest": 0.7387,
+  "Georgia|Texas": 0.8082,
+  "Georgia|Tennessee": 0.7845,
+  "Georgia|Miami": 0.7763,
+  "Georgia|BYU": 0.8619,
+  "Georgia|Indiana": 0.8574,
+  "Georgia|Texas Tech": 0.8469,
+  "Georgia|Iowa": 0.8427,
+  "Georgia|Boise State": 0.9438,
+  "Utah|Notre Dame": 0.2479,
+  "Utah|Wake Forest": 0.4141,
+  "Utah|Texas": 0.513,
+  "Utah|Tennessee": 0.4764,
+  "Utah|Miami": 0.4644,
+  "Utah|BYU": 0.6092,
+  "Utah|Indiana": 0.6004,
+  "Utah|Texas Tech": 0.5803,
+  "Utah|Iowa": 0.5724,
+  "Utah|Boise State": 0.8074,
+  "Notre Dame|Wake Forest": 0.6819,
+  "Notre Dame|Texas": 0.7616,
+  "Notre Dame|Tennessee": 0.734,
+  "Notre Dame|Miami": 0.7245,
+  "Notre Dame|BYU": 0.8255,
+  "Notre Dame|Indiana": 0.8201,
+  "Notre Dame|Texas Tech": 0.8075,
+  "Notre Dame|Iowa": 0.8024,
+  "Notre Dame|Boise State": 0.9271,
+  "Wake Forest|Texas": 0.5984,
+  "Wake Forest|Tennessee": 0.5628,
+  "Wake Forest|Miami": 0.5509,
+  "Wake Forest|BYU": 0.6881,
+  "Wake Forest|Indiana": 0.6801,
+  "Wake Forest|Texas Tech": 0.6617,
+  "Wake Forest|Iowa": 0.6545,
+  "Wake Forest|Boise State": 0.8558,
+  "Texas|Tennessee": 0.4635,
+  "Texas|Miami": 0.4515,
+  "Texas|BYU": 0.5968,
+  "Texas|Indiana": 0.5879,
+  "Texas|Texas Tech": 0.5676,
+  "Texas|Iowa": 0.5597,
+  "Texas|Boise State": 0.7992,
+  "Tennessee|Miami": 0.488,
+  "Tennessee|BYU": 0.6315,
+  "Tennessee|Indiana": 0.6229,
+  "Tennessee|Texas Tech": 0.6031,
+  "Tennessee|Iowa": 0.5954,
+  "Tennessee|Boise State": 0.8217,
+  "Miami|BYU": 0.6426,
+  "Miami|Indiana": 0.6341,
+  "Miami|Texas Tech": 0.6146,
+  "Miami|Iowa": 0.6069,
+  "Miami|Boise State": 0.8286,
+  "BYU|Indiana": 0.4908,
+  "BYU|Texas Tech": 0.47,
+  "BYU|Iowa": 0.462,
+  "BYU|Boise State": 0.7289,
+  "Indiana|Texas Tech": 0.4792,
+  "Indiana|Iowa": 0.4712,
+  "Indiana|Boise State": 0.7361,
+  "Texas Tech|Iowa": 0.4919,
+  "Texas Tech|Boise State": 0.752,
+  "Iowa|Boise State": 0.7579
+ },
+ "games": [
+  {
+   "id": 401874295,
+   "home": "BYU",
+   "away": "Indiana",
+   "kickoff_utc": "2026-12-19T01:00:00.000Z",
+   "neutral": false,
+   "venue": "LaVell Edwards Stadium",
+   "notes": "College Football Playoff First Round Game",
+   "final": true,
+   "home_pts": 31,
+   "away_pts": 21,
+   "p_home": 0.5002,
+   "locked": true
+  },
+  {
+   "id": 401874296,
+   "home": "Tennessee",
+   "away": "Iowa",
+   "kickoff_utc": "2026-12-19T17:00:00.000Z",
+   "neutral": false,
+   "venue": "Neyland Stadium",
+   "notes": "College Football Playoff First Round Game",
+   "final": true,
+   "home_pts": 24,
+   "away_pts": 25,
+   "p_home": 0.6965,
+   "locked": true
+  },
+  {
+   "id": 401874297,
+   "home": "Texas",
+   "away": "Boise State",
+   "kickoff_utc": "2026-12-19T20:30:00.000Z",
+   "neutral": false,
+   "venue": "DKR-Texas Memorial Stadium",
+   "notes": "College Football Playoff First Round Game",
+   "final": true,
+   "home_pts": 44,
+   "away_pts": 18,
+   "p_home": 0.8294,
+   "locked": true
+  },
+  {
+   "id": 401874298,
+   "home": "Miami",
+   "away": "Texas Tech",
+   "kickoff_utc": "2026-12-20T00:30:00.000Z",
+   "neutral": false,
+   "venue": "Hard Rock Stadium",
+   "notes": "College Football Playoff First Round Game",
+   "final": true,
+   "home_pts": 35,
+   "away_pts": 33,
+   "p_home": 0.6889,
+   "locked": true
+  },
+  {
+   "id": 401874299,
+   "home": "Utah",
+   "away": "Miami",
+   "kickoff_utc": "2026-12-31T00:30:00.000Z",
+   "neutral": true,
+   "venue": "State Farm Stadium",
+   "notes": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+   "final": false,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.449,
+   "locked": false
+  },
+  {
+   "id": 401874320,
+   "home": "Notre Dame",
+   "away": "Iowa",
+   "kickoff_utc": "2027-01-01T17:00:00.000Z",
+   "neutral": true,
+   "venue": "AT&T Stadium",
+   "notes": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+   "final": false,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.7926,
+   "locked": false
+  },
+  {
+   "id": 401874342,
+   "home": "Georgia",
+   "away": "BYU",
+   "kickoff_utc": "2027-01-01T21:00:00.000Z",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "notes": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+   "final": false,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.8545,
+   "locked": false
+  },
+  {
+   "id": 401874321,
+   "home": "Wake Forest",
+   "away": "Texas",
+   "kickoff_utc": "2027-01-02T01:00:00.000Z",
+   "neutral": true,
+   "venue": "Rose Bowl",
+   "notes": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+   "final": false,
+   "home_pts": null,
+   "away_pts": null,
+   "p_home": 0.5834,
+   "locked": false
+  }
+ ]
+}
