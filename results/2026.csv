@@ -911,3 +911,4 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-19,2026,1,postseason,Iowa,Tennessee,Tennessee,0.6965,0.6965,25,24,Iowa,False,True,False,Tennessee,0.6369,False
 2026-12-19,2026,1,postseason,Boise State,Texas,Texas,0.8294,0.8294,18,44,Texas,True,True,False,Texas,0.8989,True
 2026-12-21,2026,1,postseason,App State,Middle Tennessee,App State,0.4971,0.5029,45,10,App State,True,True,False,App State,0.6314,True
+2026-12-21,2026,1,postseason,Western Michigan,Texas State,Texas State,0.6429,0.6429,17,65,Texas State,True,True,False,Texas State,0.7447,True
