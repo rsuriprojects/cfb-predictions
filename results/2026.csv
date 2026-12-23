@@ -912,3 +912,6 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-19,2026,1,postseason,Boise State,Texas,Texas,0.8294,0.8294,18,44,Texas,True,True,False,Texas,0.8989,True
 2026-12-21,2026,1,postseason,App State,Middle Tennessee,App State,0.4971,0.5029,45,10,App State,True,True,False,App State,0.6314,True
 2026-12-21,2026,1,postseason,Western Michigan,Texas State,Texas State,0.6429,0.6429,17,65,Texas State,True,True,False,Texas State,0.7447,True
+2026-12-22,2026,1,postseason,Toledo,Georgia Southern,Georgia Southern,0.6925,0.6925,13,21,Georgia Southern,True,True,False,Georgia Southern,0.7041,True
+2026-12-22,2026,1,postseason,Delaware,Miami (OH),Miami (OH),0.6182,0.6182,9,28,Miami (OH),True,True,False,Delaware,0.5104,False
+2026-12-22,2026,1,postseason,Arizona State,Washington,Washington,0.7847,0.7847,23,41,Washington,True,True,False,Washington,0.6537,True
