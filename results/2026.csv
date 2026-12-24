@@ -915,3 +915,7 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-22,2026,1,postseason,Toledo,Georgia Southern,Georgia Southern,0.6925,0.6925,13,21,Georgia Southern,True,True,False,Georgia Southern,0.7041,True
 2026-12-22,2026,1,postseason,Delaware,Miami (OH),Miami (OH),0.6182,0.6182,9,28,Miami (OH),True,True,False,Delaware,0.5104,False
 2026-12-22,2026,1,postseason,Arizona State,Washington,Washington,0.7847,0.7847,23,41,Washington,True,True,False,Washington,0.6537,True
+2026-12-23,2026,1,postseason,UTSA,Air Force,UTSA,0.2934,0.7066,7,31,Air Force,False,True,False,Air Force,0.7211,True
+2026-12-23,2026,1,postseason,Louisiana,Jacksonville State,Louisiana,0.382,0.618,31,25,Louisiana,True,True,False,Louisiana,0.5149,True
+2026-12-23,2026,1,postseason,Liberty,New Mexico,New Mexico,0.5037,0.5037,20,34,New Mexico,True,True,False,Liberty,0.5649,False
+2026-12-23,2026,1,postseason,Stanford,Oregon State,Oregon State,0.5685,0.5685,50,35,Stanford,False,True,False,Oregon State,0.5344,False

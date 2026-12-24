@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T17:57:53.723583+00:00",
+ "generated_at_utc": "2026-12-24T17:49:36.159848+00:00",
  "season": 2026,
  "seeds": [
   "Georgia",
@@ -299,7 +299,7 @@
    "home_pts": null,
    "away_pts": null,
    "p_home": 0.7926,
-   "locked": false
+   "locked": true
   },
   {
    "id": 401874342,
