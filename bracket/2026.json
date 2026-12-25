@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24T17:49:36.159848+00:00",
+ "generated_at_utc": "2026-12-25T17:50:56.461758+00:00",
  "season": 2026,
  "seeds": [
   "Georgia",
@@ -313,7 +313,7 @@
    "home_pts": null,
    "away_pts": null,
    "p_home": 0.8545,
-   "locked": false
+   "locked": true
   },
   {
    "id": 401874321,
@@ -322,12 +322,12 @@
    "kickoff_utc": "2027-01-02T01:00:00.000Z",
    "neutral": true,
    "venue": "Rose Bowl",
-   "notes": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+   "notes": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
    "final": false,
    "home_pts": null,
    "away_pts": null,
    "p_home": 0.5834,
-   "locked": false
+   "locked": true
   }
  ]
 }

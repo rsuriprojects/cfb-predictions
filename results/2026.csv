@@ -919,3 +919,5 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-23,2026,1,postseason,Louisiana,Jacksonville State,Louisiana,0.382,0.618,31,25,Louisiana,True,True,False,Louisiana,0.5149,True
 2026-12-23,2026,1,postseason,Liberty,New Mexico,New Mexico,0.5037,0.5037,20,34,New Mexico,True,True,False,Liberty,0.5649,False
 2026-12-23,2026,1,postseason,Stanford,Oregon State,Oregon State,0.5685,0.5685,50,35,Stanford,False,True,False,Oregon State,0.5344,False
+2026-12-24,2026,1,postseason,Wyoming,Tulane,Wyoming,0.4751,0.5249,34,26,Wyoming,True,True,False,Wyoming,0.5694,True
+2026-12-24,2026,1,postseason,San Diego State,UNLV,UNLV,0.5239,0.5239,25,47,UNLV,True,True,False,UNLV,0.5569,True
