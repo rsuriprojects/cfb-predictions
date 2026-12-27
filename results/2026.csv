@@ -921,3 +921,8 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-23,2026,1,postseason,Stanford,Oregon State,Oregon State,0.5685,0.5685,50,35,Stanford,False,True,False,Oregon State,0.5344,False
 2026-12-24,2026,1,postseason,Wyoming,Tulane,Wyoming,0.4751,0.5249,34,26,Wyoming,True,True,False,Wyoming,0.5694,True
 2026-12-24,2026,1,postseason,San Diego State,UNLV,UNLV,0.5239,0.5239,25,47,UNLV,True,True,False,UNLV,0.5569,True
+2026-12-26,2026,1,postseason,Marshall,Central Michigan,Central Michigan,0.5034,0.5034,41,24,Marshall,False,True,False,Marshall,0.5712,True
+2026-12-26,2026,1,postseason,Illinois,North Carolina,North Carolina,0.6381,0.6381,35,14,Illinois,False,True,False,North Carolina,0.6533,False
+2026-12-26,2026,1,postseason,Virginia,Northwestern,Northwestern,0.5846,0.5846,14,20,Northwestern,True,True,False,Northwestern,0.5339,True
+2026-12-26,2026,1,postseason,James Madison,Pittsburgh,James Madison,0.3428,0.6572,31,17,James Madison,True,True,False,James Madison,0.5987,True
+2026-12-26,2026,1,postseason,Minnesota,UCF,Minnesota,0.4523,0.5477,3,24,UCF,False,True,False,UCF,0.6058,True
