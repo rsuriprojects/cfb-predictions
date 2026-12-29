@@ -926,3 +926,5 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-26,2026,1,postseason,Virginia,Northwestern,Northwestern,0.5846,0.5846,14,20,Northwestern,True,True,False,Northwestern,0.5339,True
 2026-12-26,2026,1,postseason,James Madison,Pittsburgh,James Madison,0.3428,0.6572,31,17,James Madison,True,True,False,James Madison,0.5987,True
 2026-12-26,2026,1,postseason,Minnesota,UCF,Minnesota,0.4523,0.5477,3,24,UCF,False,True,False,UCF,0.6058,True
+2026-12-28,2026,1,postseason,Duke,Arizona,Arizona,0.6893,0.6893,14,24,Arizona,True,True,False,Arizona,0.6606,True
+2026-12-28,2026,1,postseason,Army,Virginia Tech,Virginia Tech,0.6108,0.6108,34,18,Army,False,True,False,Virginia Tech,0.5639,False
