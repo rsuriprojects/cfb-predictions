@@ -928,3 +928,6 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-26,2026,1,postseason,Minnesota,UCF,Minnesota,0.4523,0.5477,3,24,UCF,False,True,False,UCF,0.6058,True
 2026-12-28,2026,1,postseason,Duke,Arizona,Arizona,0.6893,0.6893,14,24,Arizona,True,True,False,Arizona,0.6606,True
 2026-12-28,2026,1,postseason,Army,Virginia Tech,Virginia Tech,0.6108,0.6108,34,18,Army,False,True,False,Virginia Tech,0.5639,False
+2026-12-29,2026,1,postseason,Oklahoma State,Clemson,Clemson,0.5135,0.5135,44,21,Oklahoma State,False,True,False,Clemson,0.5235,False
+2026-12-29,2026,1,postseason,Houston,Oregon,Oregon,0.7551,0.7551,16,38,Oregon,True,True,False,Oregon,0.6158,True
+2026-12-29,2026,1,postseason,East Carolina,South Carolina,South Carolina,0.8063,0.8063,27,35,South Carolina,True,True,False,South Carolina,0.8169,True
