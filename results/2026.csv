@@ -931,3 +931,6 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-29,2026,1,postseason,Oklahoma State,Clemson,Clemson,0.5135,0.5135,44,21,Oklahoma State,False,True,False,Clemson,0.5235,False
 2026-12-29,2026,1,postseason,Houston,Oregon,Oregon,0.7551,0.7551,16,38,Oregon,True,True,False,Oregon,0.6158,True
 2026-12-29,2026,1,postseason,East Carolina,South Carolina,South Carolina,0.8063,0.8063,27,35,South Carolina,True,True,False,South Carolina,0.8169,True
+2026-12-30,2026,1,postseason,Louisville,Auburn,Auburn,0.5024,0.5024,17,61,Auburn,True,True,False,Auburn,0.6163,True
+2026-12-30,2026,1,postseason,Penn State,Kentucky,Penn State,0.4169,0.5831,27,20,Penn State,True,True,False,Kentucky,0.5895,False
+2026-12-30,2026,1,postseason,Miami,Utah,Miami,0.449,0.551,18,35,Utah,False,True,False,Miami,0.5285,False
