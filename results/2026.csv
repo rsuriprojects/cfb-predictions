@@ -934,3 +934,7 @@ game_date,season,week,season_type,away,home,pick,p_home,conf,away_pts,home_pts,w
 2026-12-30,2026,1,postseason,Louisville,Auburn,Auburn,0.5024,0.5024,17,61,Auburn,True,True,False,Auburn,0.6163,True
 2026-12-30,2026,1,postseason,Penn State,Kentucky,Penn State,0.4169,0.5831,27,20,Penn State,True,True,False,Kentucky,0.5895,False
 2026-12-30,2026,1,postseason,Miami,Utah,Miami,0.449,0.551,18,35,Utah,False,True,False,Miami,0.5285,False
+2026-12-31,2026,1,postseason,Baylor,Missouri,Missouri,0.66,0.66,28,31,Missouri,True,True,False,Missouri,0.6437,True
+2026-12-31,2026,1,postseason,Florida,Nebraska,Florida,0.3663,0.6337,18,22,Nebraska,False,True,False,Florida,0.5623,False
+2026-12-31,2026,1,postseason,USC,Ole Miss,USC,0.3954,0.6046,24,35,Ole Miss,False,True,False,USC,0.5108,False
+2026-12-31,2026,1,postseason,SMU,UCLA,UCLA,0.6304,0.6304,0,30,UCLA,True,True,False,UCLA,0.6417,True
